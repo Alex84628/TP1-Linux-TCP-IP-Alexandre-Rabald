@@ -1,1 +1,38 @@
 # TP1-Linux-TCP-IP
+## Point A :
+### Q1. Qu'est-ce qu'un NAT ?
+Le NAT(Network Address Translation) est un mecanisme qui permet à plusieurs appareil d'un réseau privé de partager une adresse IP pour communiquer à internet. Le NAT est generalement implémenté sur un routeur ou une box internet. Quand un appreil envoie des données vers internet, le routeur remplace l'adresse IP source par son adresse IP publique. Quand un appreil reçoit des données, le routeur remplace l'IP publique par l'IP privé de l'appreil.
+### Q2. Quelle est la différence entre Bridge et NAT ?
+
+## Point C :
+### Q3. Quelle(s) commande(s) utilisez pour obtenir ces informations (sur la machine Host – Windows et sur la machine virtuelle – linux) ?
+#### Machine Host – Windows :
+##### ipconfig :
+Affiche les caractéristique réseaux de la machine.
+#### Machine virtuelle – linux :
+##### sudo ifconfig :
+
+### Q4. Qu'observez-vous après avoir Pinger l'hôte depuis la VM et inversement ?  
+
+### Q5. A quoi sert la commande "ping" ?  Par quel réseau transitent les paquets de requêtes/réponses des "ping" entre ces 2 machines ? 
+
+### Q6. Où se situe ce réseau ? 
+
+## Point C :
+### Q7. Quelle est la différence entre le package « telnetd » et « telnet » ? 
+
+### Q8. Quel est le port lié à au service / application telnet  
+
+### Q9. A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le mot de passe ? Justifiez votre réponse.  
+
+### Q10. A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le mot de passe ? Justifiez votre réponse.
+
+### Q11. Pouvez-vous ouvrir une session telnet avec l'utilisateur root ?
+
+### Q12. Pourquoi cela pourrait-il être dangereux ?
+
+### Q13. Quels sont l'utilité et les avantages/inconvénients de telnet ? 
+
+### Q14. Quels sont l’utilité et les avantages/inconvénients de ssh? 
+
+### Q15. En illustrant votre propos au moyen de captures Wireshark, expliquez pourquoi telnet est bloqué par la plupart des firewalls et pourquoi SSH a quasiment totalement remplacé telnet aujourd’hui. 
