@@ -9,9 +9,13 @@ Le NAT(Network Address Translation) est un mecanisme qui permet à plusieurs app
 #### Machine Host – Windows :
 ##### ipconfig :
 Affiche les caractéristique réseaux de la machine.
+<img width="661" height="545" alt="image" src="https://github.com/user-attachments/assets/2483c6bb-61c6-4b36-a183-48802086a07f" />
+
 #### Machine virtuelle – linux :
 ##### sudo ifconfig :
 Affiche les caractéristique réseaux de la machine. (Le sudo donne les droit administrateur)
+<img width="641" height="310" alt="image" src="https://github.com/user-attachments/assets/9bfa9863-330b-4876-9bf2-ab85d35383ea" />
+
 ### Q4. Qu'observez-vous après avoir Pinger l'hôte depuis la VM et inversement ?  
 #### Ping depuis Windows à Linux :
 <img width="656" height="241" alt="image" src="https://github.com/user-attachments/assets/deae10a8-381e-468d-b9c5-d9213ca5dbfb" />
