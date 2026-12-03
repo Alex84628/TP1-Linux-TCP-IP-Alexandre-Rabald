@@ -28,7 +28,7 @@ Affiche les caractéristique réseaux de la machine. (Le sudo donne les droit ad
 <img width="508" height="161" alt="image" src="https://github.com/user-attachments/assets/3d60a1fb-60d1-4144-bf50-90c6ede3d2dd" />
 
 ### Q5. A quoi sert la commande "ping" ?  Par quel réseau transitent les paquets de requêtes/réponses des "ping" entre ces 2 machines ? 
-
+La commande ping permet de tester l'atteignabilité d'une machine au niveau IP. Elle utilise le protocole ICMP (Internet Control Message Protocol). La machine testée répond si elle est atteignable.
 ### Q6. Où se situe ce réseau ? 
 
 ### Remarque/Question : A quoi devez-vous prêter attention lorsque vous effectuez une manipulation qui nécessite des droits administrateurs sous linux ? 
