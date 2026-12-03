@@ -3,7 +3,7 @@
 ### Q1. Qu'est-ce qu'un NAT ?
 Le NAT(Network Address Translation) est un mecanisme qui permet à plusieurs appareil d'un réseau privé de partager une adresse IP pour communiquer à internet. Le NAT est generalement implémenté sur un routeur ou une box internet. Quand un appreil envoie des données vers internet, le routeur remplace l'adresse IP source par son adresse IP publique. Quand un appreil reçoit des données, le routeur remplace l'IP publique par l'IP privé de l'appreil.
 ### Q2. Quelle est la différence entre Bridge et NAT ?
-
+En Nat, la machine virtuel utilise son propre reseau privé. En Bridged, la machine virtuel utilise le même réseau que le PC hote.
 ## Point C :
 ### Q3. Quelle(s) commande(s) utilisez pour obtenir ces informations (sur la machine Host – Windows et sur la machine virtuelle – linux) ?
 #### Machine Host – Windows :
