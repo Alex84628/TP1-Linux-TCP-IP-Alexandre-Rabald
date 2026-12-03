@@ -35,7 +35,7 @@ La commande ping permet de tester l'atteignabilité d'une machine au niveau IP. 
 
 ## Point C :
 ### Q7. Quelle est la différence entre le package « telnetd » et « telnet » ? 
-
+alt 7 pour |
 ### Q8. Quel est le port lié à au service / application telnet  
 
 ### Q9. A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le mot de passe ? Justifiez votre réponse.  
